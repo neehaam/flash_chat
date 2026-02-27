@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "215465312536",
+    "project_id": "flash-chat-7eca3",
+    "storage_bucket": "flash-chat-7eca3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:215465312536:android:488fc8a06e3af4d1875e6d",
+        "android_client_info": {
+          "package_name": "co.maheen.flash_chat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8GOqvFRbYwdeemrcWBccfdn6DZhQD7ao"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
