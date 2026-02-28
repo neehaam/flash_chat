@@ -1,0 +1,7 @@
+    {
+      "client": [
+        {
+          "api_key": [{ "current_key": "YOUR_API_KEY_HERE" }]
+        }
+      ]
+    }
